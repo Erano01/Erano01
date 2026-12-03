@@ -1,14 +1,25 @@
-<h1 align="center">Hello 👋,  I'm Ali</h1>
-<h3>Fullstack Developer · Java · Vue.js · C++</h3>
-<p>
-I started programming in Java back in 2016–2017, during my second year of high school, well before I knew where it would take me. Over the years I deepened my foundation in Java SE, Design Patterns, and SOLID principles, then went on to complete my associate degree in Computer Programming, during which I picked up Spring Framework, Hibernate, and a genuine passion for building things.
+<h1 align="center">Hi, I'm Ali 👋</h1>
+<p align="center">Full-stack developer · Java / Spring Boot · Vue.js · C++</p>
 
-Outside of formal coursework, I got into game modding and server-side development, shipping multiple projects, and selling them as a freelancer. It was hands-on, self-directed, and taught me more than any classroom did.
-After graduating, I went deep on Domain-Driven Design and Hexagonal Architecture, drawn to the way they bring structure and intention to complex systems.
-Since 2025, I've been rounding out my skill set on the frontend side with Vue.js, Sass, and UI/UX design in Figma, and at this point I work comfortably across the full stack. I'm currently building WeLiveCoach, an e-sport coaching platform, entirely solo. On the side, I'm advancing my knowledge in C++, with a focus on graphics APIs, game development, and modding as hobby.
+I build backend-heavy applications with Java and Spring Boot and handle the
+frontend, UI/UX and deployment myself. I care about clean architecture
+(DDD, hexagonal) and stable, well-designed APIs.
 
-I enjoy both ends of the spectrum: the closeness of systems programming and the clarity of good abstraction. I find value in each, and I try not to treat either as an absolute.
-</p>
+### Currently
+- **WeLiveCoach**: e-sports coaching and live streaming platform, built solo
+- Learning C++ graphics programming (Vulkan)
+
+### Selected projects
+- [**EranoAPI**](https://github.com/Erano01/EranoAPI): version-agnostic Minecraft API, one jar from 1.8 to 26.x across Spigot, Paper, Forge and Fabric
+- [**WarbandLib**](https://github.com/Erano01/WarbandLib): plugin runtime with a stable, versioned C ABI for Mount & Blade: Warband
+- [**WorldsEdgeLink-API**](https://github.com/Erano01/WorldsEdgeLink-API): Spring Boot 4 service that syncs Age of Empires leaderboard and match data
+- [**SF-Lab**](https://github.com/Erano01/SF-Lab): multi-module lab exploring the Spring ecosystem
+
+### Tools
+[![Stack](https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,kafka,rabbitmq,docker,vue,sass,figma,cpp,cmake,vulkan,linux)](https://skillicons.dev)
+
+### Contact
+[LinkedIn](https://linkedin.com/in/muhammed-ali-sert-55104120b) · [Stack Overflow](https://stackoverflow.com/users/15285738)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
