@@ -47,10 +47,8 @@ frontend, UI/UX and deployment myself. I care about clean architecture
 </tr>
 </table>
 
-<h3 align="left">GitHub Last 30 Day Activity Graph</h3>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Erano01&theme=github-compact" alt="GitHub Activity Graph" />
-</p>
+### Contact
+[LinkedIn](https://www.linkedin.com/in/muhammed-ali-sert-55104120b/) · [Email](mailto:muhammedalisert01@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/15285738)
 
 <h3 align="left">GitHub Stats & Top Languages</h3>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erano01&theme=dark&show_icons=true&hide_border=true&layout=compact" alt="Erano01's GitHub Stats" />
