@@ -5,16 +5,6 @@ I build backend-heavy applications with Java and Spring Boot and handle the
 frontend, UI/UX and deployment myself. I care about clean architecture
 (DDD, hexagonal) and stable, well-designed APIs.
 
-### Currently
-- **WeLiveCoach**: e-sports coaching and live streaming platform, built solo
-- Learning C++ graphics programming (Vulkan)
-
-### Selected projects
-- [**EranoAPI**](https://github.com/Erano01/EranoAPI): version-agnostic Minecraft API, one jar from 1.8 to 26.x across Spigot, Paper, Forge and Fabric
-- [**WarbandLib**](https://github.com/Erano01/WarbandLib): plugin runtime with a stable, versioned C ABI for Mount & Blade: Warband
-- [**WorldsEdgeLink-API**](https://github.com/Erano01/WorldsEdgeLink-API): Spring Boot 4 service that syncs Age of Empires leaderboard and match data
-- [**SF-Lab**](https://github.com/Erano01/SF-Lab): multi-module lab exploring the Spring ecosystem
-
 <h3 align="left">Languages and Tools:</h3>
 <table>
 <tr>
