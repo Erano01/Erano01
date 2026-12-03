@@ -5,6 +5,8 @@ I build backend-heavy applications with Java and Spring Boot and handle the
 frontend, UI/UX and deployment myself. I care about clean architecture
 (DDD, hexagonal) and stable, well-designed APIs.
 
+I enjoy both ends of the spectrum: the closeness of systems programming and the clarity of good abstraction. I find value in each, and I try not to treat either as an absolute.
+
 <h3 align="left">Languages and Tools:</h3>
 <table>
 <tr>
