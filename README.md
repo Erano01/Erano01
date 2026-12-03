@@ -15,18 +15,6 @@ frontend, UI/UX and deployment myself. I care about clean architecture
 - [**WorldsEdgeLink-API**](https://github.com/Erano01/WorldsEdgeLink-API): Spring Boot 4 service that syncs Age of Empires leaderboard and match data
 - [**SF-Lab**](https://github.com/Erano01/SF-Lab): multi-module lab exploring the Spring ecosystem
 
-### Tools
-[![Stack](https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,kafka,rabbitmq,docker,vue,sass,figma,cpp,cmake,vulkan,linux)](https://skillicons.dev)
-
-### Contact
-[LinkedIn](https://linkedin.com/in/muhammed-ali-sert-55104120b) · [Stack Overflow](https://stackoverflow.com/users/15285738)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhammed-ali-sert-55104120b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammed ali sert" height="30" width="40" /></a>&nbsp;
-<a href="https://stackoverflow.com/users/15285738" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="15285738" height="30" width="40" /></a>
-</p>
-
 <h3 align="left">Languages and Tools:</h3>
 <table>
 <tr>
